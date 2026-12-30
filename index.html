@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Token Rescue – Missione ottimizzazione</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <nav>
+      <button onclick="home()" class="brand">
+        <svg
+          width="32"
+          height="36"
+          viewBox="0 0 32 36"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+        >
+          <path
+            d="M16 2L30 10V26L16 34L2 26V10Z M2 10L16 18L30 10M16 18V34M9 6L23 14V22"
+          />
+        </svg>
+        TOKEN RESCUE
+      </button>
+      <button onclick="dictionary()">Glossario</button
+      ><button onclick="lab()">Simulatore</button
+      ><button onclick="teacher()">Docente</button
+      ><button id="motion" onclick="toggle()">Animazioni</button>
+    </nav>
+  </header>
+  <main id="screen"></main>
+  <footer>
+    ATI Formazione &nbsp; / &nbsp; FonARCom<br />Progettazione didattica a cura
+    del Dott. Domenico Bennardi – Corso di Intelligenza Artificiale Generativa
+    per lo Sviluppo Software
+  </footer>
+  <dialog>
+    <form method="dialog"><button>Chiudi ×</button></form>
+    <article></article>
+  </dialog>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</html>
